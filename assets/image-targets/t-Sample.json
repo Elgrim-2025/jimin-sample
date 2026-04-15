@@ -1,0 +1,17 @@
+{
+  "imagePath": "assets/image-targets/t-Sample_luminance.png",
+  "name": "t-Sample",
+  "type": "FLAT",
+  "properties": {
+    "left": 0,
+    "top": 79,
+    "width": 662,
+    "height": 883,
+    "isRotated": false,
+    "originalWidth": 662,
+    "originalHeight": 1040
+  },
+  "metadata": null,
+  "created": 1776234704222,
+  "updated": 1776234704222
+}
